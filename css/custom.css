@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
+.font-title { font-family: 'UnifrakturCook', serif; }
+
+/* Glow animado hero */
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 20px #7ec8f3, 0 0 40px #ADD8E6; }
+  50% { box-shadow: 0 0 30px #00BFFF, 0 0 60px #7ec8f3; }
+}
+.animate-glow { animation: glowPulse 3s infinite; }
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+.reveal-card { opacity: 0; transform: translateY(50px) scale(0.9); transition: all 0.8s ease-out; }
+.reveal-card.active { opacity: 1; transform: translateY(0) scale(1); }
+
+/* Parallax Hero */
+#hero-bg { transform: translateY(0); transition: transform 0.2s ease-out; }
+
+/* Efeito de transição suave entre páginas */
+body {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+body.fade-out {
+  opacity: 0;
+}
+
+/* Brilho e leve flutuação do botão */
+#nextPageBtn {
+  animation: float 3s ease-in-out infinite, glowPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 10px #ADD8E6; }
+  50% { box-shadow: 0 0 20px #6cc9f5; }
+}
+/* Transição entre páginas */
+body {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+body.fade-out {
+  opacity: 0;
+}
+
+/* Animações etéreas */
+#nextPageBtn, #prevPageBtn {
+  animation: float 3s ease-in-out infinite, glowPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 10px #ADD8E6; }
+  50% { box-shadow: 0 0 20px #6cc9f5; }
+}

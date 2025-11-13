@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth bg-[#1a1a1a] text-[#e0e0e0]">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hollow Knight - Galeria</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="min-h-screen flex flex-col overflow-x-hidden">
+
+<header class="fixed top-0 left-0 w-full bg-[#121212cc] backdrop-blur-md z-30 shadow-md">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between p-4">
+    <a href="index.html" class="flex items-center space-x-3">
+      <div class="w-10 h-10 bg-[#ADD8E6] rounded-full flex items-center justify-center text-[#1a1a1a] font-title text-2xl select-none">HK</div>
+      <span class="text-white text-xl font-title tracking-wide select-none">Hollow Knight</span>
+    </a>
+    <ul class="hidden md:flex space-x-8 text-lg font-semibold">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="informacoes.html" class="nav-link">Informações</a></li>
+      <li><a href="galeria.html" class="nav-link text-[#ADD8E6]">Galeria</a></li>
+      <li><a href="mapa_midia.html" class="nav-link">Mapa &amp; Mídia</a></li>
+    </ul>
+    <button aria-label="Menu" class="md:hidden text-[#ADD8E6]" id="hamburger">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="#ADD8E6" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+</header>
+
+<div class="h-20"></div>
+
+<!-- Hero Section -->
+<section class="relative flex flex-col justify-center items-center text-center text-white min-h-[70vh] overflow-hidden">
+  <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-transform duration-1000" style="background-image: url('images/galeria-hero.jpg');"></div>
+  <div class="relative z-10 bg-[#121212cc] p-8 rounded-lg max-w-3xl animate-glow">
+    <h1 class="text-5xl md:text-7xl font-title mb-4 drop-shadow-lg hero-title text-[#ADD8E6]">Galeria</h1>
+    <p class="text-xl md:text-2xl mb-8 font-light drop-shadow-md hero-subtitle">Momentos, personagens e lugares icônicos do mundo de Hallownest.</p>
+  </div>
+</section>
+
+<!-- Galeria -->
+<section class="max-w-7xl mx-auto px-6 py-16 reveal">
+  <h2 class="text-4xl font-title text-center mb-12 text-[#ADD8E6]">Imagens &amp; Artes</h2>
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    <div class="relative overflow-hidden rounded-lg shadow-2xl group reveal-card">
+      <img src="images/my-favorite-moments-in-hollow-knight-v0-4ku4gecknvzc1.png" alt="Imagem 1 Hollow Knight" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+    </div>
+    <div class="relative overflow-hidden rounded-lg shadow-2xl group reveal-card">
+      <img src="images/maxresdefault.png" alt="Imagem 2 Hollow Knight" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+    </div>
+    <div class="relative overflow-hidden rounded-lg shadow-2xl group reveal-card">
+      <img src="images/Hollow-Knight_06-12-18.png" alt="Imagem 3 Hollow Knight" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+    </div>
+    <div class="relative overflow-hidden rounded-lg shadow-2xl group reveal-card">
+      <img src="images/r.png" alt="Imagem 4 Hollow Knight" class="w-full h-56 object-cover transform group-hover:scale-110 transition duration-500">
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#121212] text-center text-sm py-6 text-[#555] select-none">
+  &copy; 2025 Hollow Knight Fan Site - Criado com ❤️ por você
+</footer>
+
+<!-- Navegação entre páginas (setas padronizadas) -->
+<div class="fixed bottom-6 right-6 flex items-center space-x-4 z-40">
+
+  <!-- ⬅️ Anterior -->
+  <a href="informacoes.html"
+     class="group relative flex items-center justify-center w-14 h-14 bg-[#121212dd] border border-[#ADD8E6]/30 rounded-full hover:scale-110 transition-transform duration-300 shadow-lg backdrop-blur-md">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="#ADD8E6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+         class="w-8 h-8 group-hover:-translate-x-1 transition-transform duration-300">
+      <path d="M15 6l-6 6 6 6" />
+    </svg>
+    <span class="absolute inset-0 rounded-full opacity-0 group-hover:opacity-30 bg-[#ADD8E6] blur-md transition duration-300"></span>
+  </a>
+
+  <!-- ➡️ Próxima -->
+  <a href="mapa_midia.html"
+     class="group relative flex items-center justify-center w-14 h-14 bg-[#121212dd] border border-[#ADD8E6]/30 rounded-full hover:scale-110 transition-transform duration-300 shadow-lg backdrop-blur-md">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="#ADD8E6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+         class="w-8 h-8 group-hover:translate-x-1 transition-transform duration-300">
+      <path d="M9 6l6 6-6 6" />
+    </svg>
+    <span class="absolute inset-0 rounded-full opacity-0 group-hover:opacity-30 bg-[#ADD8E6] blur-md transition duration-300"></span>
+  </a>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

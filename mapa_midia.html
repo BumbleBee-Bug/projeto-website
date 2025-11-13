@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth bg-[#1a1a1a] text-[#e0e0e0]">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hollow Knight - Mapa & Mídia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="min-h-screen flex flex-col overflow-x-hidden">
+
+<header class="fixed top-0 left-0 w-full bg-[#121212cc] backdrop-blur-md z-30 shadow-md">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between p-4">
+    <a href="index.html" class="flex items-center space-x-3">
+      <div class="w-10 h-10 bg-[#ADD8E6] rounded-full flex items-center justify-center text-[#1a1a1a] font-title text-2xl select-none">HK</div>
+      <span class="text-white text-xl font-title tracking-wide select-none">Hollow Knight</span>
+    </a>
+    <ul class="hidden md:flex space-x-8 text-lg font-semibold">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="informacoes.html" class="nav-link">Informações</a></li>
+      <li><a href="galeria.html" class="nav-link">Galeria</a></li>
+      <li><a href="mapa_midia.html" class="nav-link text-[#ADD8E6]">Mapa &amp; Mídia</a></li>
+    </ul>
+    <button aria-label="Menu" class="md:hidden text-[#ADD8E6]" id="hamburger">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="#ADD8E6" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+</header>
+
+<div class="h-20"></div>
+
+<!-- Hero Section -->
+<section class="relative flex flex-col justify-center items-center text-center text-white min-h-[70vh] overflow-hidden">
+  <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-transform duration-1000" style="background-image: url('images/mapa-hero.jpg');"></div>
+  <div class="relative z-10 bg-[#121212cc] p-8 rounded-lg max-w-3xl animate-glow">
+    <h1 class="text-5xl md:text-7xl font-title mb-4 drop-shadow-lg hero-title text-[#ADD8E6]">Mapa &amp; Mídia</h1>
+    <p class="text-xl md:text-2xl mb-8 font-light drop-shadow-md hero-subtitle">Explore o vasto reino de Hallownest e mergulhe em sua atmosfera única.</p>
+  </div>
+</section>
+
+<!-- Seção Mapa -->
+<section class="max-w-7xl mx-auto px-6 py-16 reveal">
+  <h2 class="text-4xl font-title text-center mb-10 text-[#ADD8E6]">Mapa do Reino</h2>
+  <div class="relative overflow-hidden rounded-lg shadow-2xl reveal-card">
+    <img src="images/hallownest.png" alt="Mapa de Hallownest" class="w-full object-cover fade-in">
+    <div class="absolute inset-0 bg-gradient-to-t from-[#121212cc] via-transparent to-[#121212cc]"></div>
+  </div>
+  <p class="text-center mt-6 text-[#ccc] max-w-3xl mx-auto leading-relaxed">
+    Hallownest é um reino subterrâneo vasto e interconectado, cheio de segredos, civilizações perdidas e criaturas enigmáticas.
+    O mapa se revela conforme o jogador explora — cada canto guarda desafios e recompensas.
+  </p>
+</section>
+
+<!-- Seção Mídia -->
+<section class="bg-[#121212] py-16 reveal">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-title mb-10 text-[#ADD8E6] text-center">Mídia &amp; Vídeos</h2>
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="card overflow-hidden reveal-card">
+        <iframe class="w-full h-60 md:h-48" src="https://www.youtube.com/embed/UAO2urG23S4" title="Trailer Oficial Hollow Knight" frameborder="0" allowfullscreen></iframe>
+        <h3 class="text-xl font-semibold mt-4 text-center">Trailer Oficial</h3>
+      </div>
+      <div class="card overflow-hidden reveal-card">
+        <iframe class="w-full h-60 md:h-48" src="https://www.youtube.com/embed/U8Wz-VwX5dw" title="Gameplay Demo Hollow Knight" frameborder="0" allowfullscreen></iframe>
+        <h3 class="text-xl font-semibold mt-4 text-center">Gameplay Demo</h3>
+      </div>
+      <div class="card overflow-hidden reveal-card">
+        <iframe class="w-full h-60 md:h-48" src="https://www.youtube.com/embed/BuO-DkSIaHA" title="Dicas de Exploração Hollow Knight" frameborder="0" allowfullscreen></iframe>
+        <h3 class="text-xl font-semibold mt-4 text-center">Dicas de Exploração</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#121212] text-center text-sm py-6 text-[#555] select-none">
+  &copy; 2025 Hollow Knight Fan Site - Criado com ❤️ por você
+</footer>
+
+<!-- Navegação entre páginas (setas padronizadas) -->
+<div class="fixed bottom-6 right-6 flex items-center space-x-4 z-40">
+
+  <!-- ⬅️ Anterior -->
+  <a href="galeria.html"
+     class="group relative flex items-center justify-center w-14 h-14 bg-[#121212dd] border border-[#ADD8E6]/30 rounded-full hover:scale-110 transition-transform duration-300 shadow-lg backdrop-blur-md">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="#ADD8E6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+         class="w-8 h-8 group-hover:-translate-x-1 transition-transform duration-300">
+      <path d="M15 6l-6 6 6 6" />
+    </svg>
+    <span class="absolute inset-0 rounded-full opacity-0 group-hover:opacity-30 bg-[#ADD8E6] blur-md transition duration-300"></span>
+  </a>
+
+  <!-- ➡️ Próxima -->
+  <a href="index.html"
+     class="group relative flex items-center justify-center w-14 h-14 bg-[#121212dd] border border-[#ADD8E6]/30 rounded-full hover:scale-110 transition-transform duration-300 shadow-lg backdrop-blur-md">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="#ADD8E6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+         class="w-8 h-8 group-hover:translate-x-1 transition-transform duration-300">
+      <path d="M9 6l6 6-6 6" />
+    </svg>
+    <span class="absolute inset-0 rounded-full opacity-0 group-hover:opacity-30 bg-[#ADD8E6] blur-md transition duration-300"></span>
+  </a>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
